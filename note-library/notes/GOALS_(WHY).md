@@ -1,0 +1,8 @@
+- Face clean and good body shape for girls and ego
+- Clean diet for those
+- Plan food and buy what is necesary. Macros and Micros
+- Have Skin care ROutine for a great facial Look.
+- Micros for health
+- Health to live longer because dead is DEAD
+- Health also to live happier because it avoids problems like sickness, gives energy and resources for good stuff. Also look better and younger when older
+- IDK WHAT AM AI DOIIING. I need a refactor for my system, keeping it simple, keeping it me.
